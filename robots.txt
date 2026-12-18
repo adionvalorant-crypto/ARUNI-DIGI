@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://adionvalorant-crypto.github.io/ARUNI-DIGI/sitemap.xml
